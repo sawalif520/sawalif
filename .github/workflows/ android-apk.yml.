@@ -1,4 +1,3 @@
-
 name: Build Sawalif APK
 
 on:
@@ -25,7 +24,7 @@ jobs:
 
       - name: Extract Sawalif project
         run: |
-          unzip sawalif_android_apk_builder.zip -d extracted
+          unzip -o sawalif_android_apk_builder.zip -d extracted
           cp -R extracted/public extracted/server extracted/db .
           cp extracted/package.json extracted/capacitor.config.json .
 
